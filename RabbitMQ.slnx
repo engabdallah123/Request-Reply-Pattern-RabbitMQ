@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsumerApp/Server.csproj" />
+  <Project Path="ConsumerApp2/Client.csproj" Id="5a6692e2-6be9-4f1c-9f6a-f7d5ad380474" />
+  <Project Path="Shared/Shared.csproj" />
+</Solution>
